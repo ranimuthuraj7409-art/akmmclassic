@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --crimson-pink: #D41450;
+    --metallic-gold: #D99A24;
+    --champagne-gold: #FFD36A;
+    --crimson-light: #FFF0F4;
+    --champagne-light: #FFFBF0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #FFFDF9;
+    color: #1C1917;
+  }
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', serif;
+}
+
+.font-sans-clean {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* 3-Color Royal Blend: Crimson Pink, Metallic Gold, Champagne Gold */
+.bg-blend-royal {
+  background: linear-gradient(135deg, #D41450 0%, #D99A24 55%, #FFD36A 100%);
+}
+
+.bg-blend-royal-subtle {
+  background: linear-gradient(135deg, rgba(212, 20, 80, 0.08) 0%, rgba(217, 154, 36, 0.08) 50%, rgba(255, 211, 106, 0.12) 100%);
+}
+
+.text-blend-royal {
+  background: linear-gradient(135deg, #D41450 0%, #D99A24 50%, #B88019 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.border-blend-royal {
+  border-image: linear-gradient(135deg, #D41450, #D99A24, #FFD36A) 1;
+}
+
+/* Radiant soft gold-crimson card glow */
+.shadow-royal-glow {
+  box-shadow: 0 10px 30px -5px rgba(212, 20, 80, 0.08), 0 0 0 1px rgba(217, 154, 36, 0.25);
+}
+
+.shadow-royal-hover {
+  box-shadow: 0 20px 40px -10px rgba(212, 20, 80, 0.15), 0 0 0 1.5px rgba(217, 154, 36, 0.5);
+}

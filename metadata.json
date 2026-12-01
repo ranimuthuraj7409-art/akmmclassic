@@ -1,0 +1,6 @@
+{
+  "name": "AKMM Classic | Organic Bathing Soaps, Laundry & Essential Oils",
+  "description": "Artisanal organic bathing soaps, sustainable laundry care, and pure steam-distilled essential oils handcrafted by AKMM Classic in Tenkasi, Tamil Nadu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
